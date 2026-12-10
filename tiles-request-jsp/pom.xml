@@ -63,7 +63,7 @@ Modified by Laurent Schoelens, 2026
 		<dependency>
 			<groupId>org.apache.tomcat</groupId>
 			<artifactId>tomcat-el-api</artifactId>
-			<version>10.1.62</version>
+			<version>10.1.63</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
